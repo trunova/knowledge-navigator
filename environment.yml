@@ -1,0 +1,38 @@
+name: knowledge-navigator
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      # Core LLM & LangGraph stack
+      - langgraph>=0.1.8
+      - langchain>=0.2.14
+      - langchain-community>=0.2.9
+      - langchain-text-splitters>=0.2.2
+      - openai>=1.35.7
+      - mistralai>=0.1.8 
+      - sentence-transformers>=3.0.1
+      - duckduckgo-search>=6.1.0
+      - ollama>=0.3.0
+
+      # API + Backend
+      - fastapi>=0.111.0
+      - uvicorn>=0.30.1
+      - strawberry-graphql>=0.221.0
+      
+      # DB & Retrieval
+      - sqlalchemy>=2.0.30
+      - psycopg2-binary>=2.9.9
+      - pgvector>=0.2.5
+      - chromadb>=0.5.3
+      
+      # Utils
+      - python-dotenv>=1.0.1
+      - pydantic>=2.8.2
+      - requests>=2.32.3
+      - httpx>=0.27.0
+      - pypdf>=4.3.1
+      
+      # Testing
+      - pytest>=8.3.2
